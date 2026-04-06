@@ -1,0 +1,94 @@
+post_id,title,category,score,num_comments,author,collected_at,engagement,is_popular
+47660925,Claude Code is unusable for complex engineering tasks with the Feb updates,technology,256,153,StanAngeloff,2026-04-06 23:32:04.639639,0.5953307392996109,True
+47651540,Running Gemma 4 locally with LM Studio's new headless CLI and Claude Code,technology,365,92,vbtechguy,2026-04-06 23:32:04.639639,0.25136612021857924,True
+47655367,"Show HN: Gemma Gem – AI model embedded in a browser – no API keys, no cloud",technology,134,18,ikessler,2026-04-06 23:32:04.639639,0.13333333333333333,False
+47655466,Employers use your personal data to figure out the lowest salary you'll accept,technology,388,245,thisislife2,2026-04-06 23:32:04.639639,0.6298200514138818,True
+47649742,Nanocode: The best Claude Code that $200 can buy in pure JAX on TPUs,technology,200,27,desideratum,2026-04-06 23:32:04.639639,0.13432835820895522,True
+47656659,Media scraper Gallery-dl is moving to Codeberg after receiving a DMCA notice,technology,187,55,MoltenMonster,2026-04-06 23:32:04.639639,0.2925531914893617,False
+47652549,Iran's IRGC Publishes Satellite Imagery of OpenAI's $30B Stargate Datacenter,technology,62,33,alvivanco,2026-04-06 23:32:04.639639,0.5238095238095238,False
+47633396,Tell HN: Anthropic no longer allowing Claude Code subscriptions to use OpenClaw,technology,1083,823,firloop,2026-04-06 23:32:04.639639,0.7592250922509225,True
+47637757,Embarrassingly simple self-distillation improves code generation,technology,645,198,Anon84,2026-04-06 23:32:04.639639,0.3065015479876161,True
+47662229,The secretive plan for a Maine data center collapsed in 6 days,technology,6,0,PLenz,2026-04-06 23:32:04.639639,0.0,False
+47645432,Introduction to Computer Music (2009) [pdf],technology,227,79,luu,2026-04-06 23:32:04.639639,0.34649122807017546,True
+47633855,Claude Code Found a Linux Vulnerability Hidden for 23 Years,technology,419,268,eichin,2026-04-06 23:32:04.639639,0.638095238095238,True
+47654219,TreeSheets: Free Form Data Organizer (Hierarchical Spreadsheet),technology,13,1,n3t,2026-04-06 23:32:04.639639,0.07142857142857142,False
+47662112,Claude Code Down,technology,71,68,theahura,2026-04-06 23:32:04.639639,0.9444444444444444,False
+47622616,The Technocracy Movement of the 1930s,technology,168,136,lazydogbrownfox,2026-04-06 23:32:04.639639,0.8047337278106509,False
+47641788,Iranian missile blitz takes down AWS data centers in Bahrain and Dubai,technology,184,162,lschueller,2026-04-06 23:32:04.639639,0.8756756756756757,False
+47615490,Artemis computer running two instances of MS outlook; they can't figure out why,technology,493,362,mooreds,2026-04-06 23:32:04.639639,0.7327935222672065,True
+47650726,"Codex pricing to align with API token usage, instead of per-message",technology,200,190,ccmcarey,2026-04-06 23:32:04.639639,0.945273631840796,True
+47633640,How to Write Unmaintainable Code (1999),technology,55,17,downbad_,2026-04-06 23:32:04.639639,0.30357142857142855,False
+47620933,Memo: A language that remembers only the last 12 lines of code,technology,57,36,notem,2026-04-06 23:32:04.639639,0.6206896551724138,False
+47625244,Critics say EU risks ceding control of its tech laws under U.S. pressure,technology,240,140,nickslaughter02,2026-04-06 23:32:04.639639,0.5809128630705395,True
+47654143,Code Freezes can have the opposite effect,technology,14,3,JensRantil,2026-04-06 23:32:04.639639,0.2,False
+47599510,"Random numbers, Persian code: A mysterious signal transfixes radio sleuths",technology,128,121,thinkingemote,2026-04-06 23:32:04.639639,0.937984496124031,False
+47660954,"Germany Doxes ""UNKN,"" Head of RU Ransomware Gangs REvil, GandCrab",worldnews,150,64,Bender,2026-04-06 23:32:04.639639,0.423841059602649,False
+47647788,The threat is comfortable drift toward not understanding what you're doing,worldnews,917,594,zaikunzhang,2026-04-06 23:32:04.639639,0.6470588235294118,True
+47636765,Endian wars and anti-portability: this again?,worldnews,45,55,awilfox,2026-04-06 23:32:04.639639,1.1956521739130435,False
+47653036,Satellite firm Planet Labs to indefinitely withold Iran war imagery,worldnews,41,12,anigbrowl,2026-04-06 23:32:04.639639,0.2857142857142857,False
+47656682,Winners of the 2026 Kokuyo Design Awards,worldnews,52,16,zdw,2026-04-06 23:32:04.639639,0.3018867924528302,False
+47596739,Mercor says it was hit by cyberattack tied to compromise LiteLLM,worldnews,151,45,jackson-mcd,2026-04-06 23:32:04.639639,0.29605263157894735,False
+47615002,Qwen3.6-Plus: Towards real world agents,worldnews,590,209,pretext,2026-04-06 23:32:04.639639,0.3536379018612521,True
+47645817,How Pope Leo is pushing back on divine justification of war,worldnews,75,41,1659447091,2026-04-06 23:32:04.639639,0.5394736842105263,False
+47627419,The Axios supply chain attack used individually targeted social engineering,worldnews,47,11,cmitsakis,2026-04-06 23:32:04.639639,0.22916666666666666,False
+47650273,"Meta, Google under attack as court cases bypass 30-year-old legal shield",worldnews,18,10,1vuio0pswjnm7,2026-04-06 23:32:04.639639,0.5263157894736842,False
+47625311,Bun: cgroup-aware AvailableParallelism / HardwareConcurrency on Linux,worldnews,45,24,tosh,2026-04-06 23:32:04.639639,0.5217391304347826,False
+47615756,Renewables reached nearly 50% of global electricity capacity last year,worldnews,296,148,Growtika,2026-04-06 23:32:04.639639,0.4983164983164983,True
+47644934,"Delve claiming that whistleblower was part of a ""targeted cyberattack""",worldnews,6,2,rrvsh,2026-04-06 23:32:04.639639,0.2857142857142857,False
+47624317,New Rowhammer attacks give complete control of machines running Nvidia GPUs,worldnews,132,10,01-_-,2026-04-06 23:32:04.639639,0.07518796992481203,False
+47653816,UK intelligence censored report on global warming and homeland security,worldnews,97,55,ewidar,2026-04-06 23:32:04.639639,0.5612244897959183,False
+47618221,The Australian government has announced gambling advertising reforms,worldnews,133,101,gostsamo,2026-04-06 23:32:04.639639,0.753731343283582,False
+47648102,Every dependency you add is a supply chain attack waiting to happen,worldnews,8,0,birdculture,2026-04-06 23:32:04.639639,0.0,False
+47650022,Banray.eu: Raising awareness of the terrible idea that is always-on AI glasses,worldnews,36,19,ChrisArchitect,2026-04-06 23:32:04.639639,0.5135135135135135,False
+47657396,US-Iran war explained by Chinese AI animation: Legend of the Valley of Gold [video],worldnews,6,0,Eridanus2,2026-04-06 23:32:04.639639,0.0,False
+47601310,"Iran war sparks renewables boom as Europeans rush to buy solar, heat pumps, EVs",worldnews,87,121,vrganj,2026-04-06 23:32:04.639639,1.375,False
+47656501,The 1987 game “The Last Ninja” was 40 kilobytes,sports,239,152,keepamovin,2026-04-06 23:32:04.639639,0.6333333333333333,True
+47637377,LÖVE: 2D Game Framework for Lua,sports,380,192,cl3misch,2026-04-06 23:32:04.639639,0.5039370078740157,True
+47640728,Show HN: A game where you build a GPU,sports,937,181,Jaso1024,2026-04-06 23:32:04.639639,0.1929637526652452,True
+47661065,"The Team Behind a Pro-Iran, Lego-Themed Viral-Video Campaign",sports,71,85,tantalor,2026-04-06 23:32:04.639639,1.1805555555555556,False
+47639727,"When legal sports betting surges, so do Americans' financial problems",sports,219,143,pseudolus,2026-04-06 23:32:04.639639,0.65,True
+47644726,"Power-washing, pool-cleaning and mowing – playing games about mundane jobs",sports,24,4,andsoitis,2026-04-06 23:32:04.639639,0.16,False
+47609564,Steam on Linux Use Skyrocketed Above 5% in March,sports,781,365,hkmaxpro,2026-04-06 23:32:04.639639,0.46675191815856776,True
+47633676,"Extra usage credit for Pro, Max, and Team plans",sports,64,61,angst,2026-04-06 23:32:04.639639,0.9384615384615385,False
+47641615,Sopwith – 1984 Game (2000),sports,97,42,elvis70,2026-04-06 23:32:04.639639,0.42857142857142855,False
+47650234,Panorama – AI that finds your team's workflows and hidden structures,sports,6,1,bryantwolf,2026-04-06 23:32:04.639639,0.14285714285714285,False
+47651019,PS3 emulator makes Cell CPU breakthrough that improves performance in all games,sports,9,0,gloxkiqcza,2026-04-06 23:32:04.639639,0.0,False
+47623053,"Show HN: Minimal Brain Teaser Web Game (Handcrafted, No AI)",sports,25,14,arttaboi,2026-04-06 23:32:04.639639,0.5384615384615384,False
+47632901,Sandbox Strategy Game for AI,sports,6,0,Stefan_Golas,2026-04-06 23:32:04.639639,0.0,False
+47656303,Case study: recovery of a corrupted 12 TB multi-device pool,science,110,57,salt4034,2026-04-06 23:32:04.639639,0.5135135135135135,False
+47650502,Computational Physics (2nd Edition) (2025),science,168,20,teleforce,2026-04-06 23:32:04.639639,0.11834319526627218,False
+47648404,My Google Workspace account suspension,science,360,213,zenincognito,2026-04-06 23:32:04.639639,0.590027700831025,True
+47629485,A case study in testing with 100+ Claude agents in parallel,science,65,51,thejash,2026-04-06 23:32:04.639639,0.7727272727272727,False
+47611993,VR Realizes the Cyberspace Metaphor,science,17,17,dryadin,2026-04-06 23:32:04.639639,0.9444444444444444,False
+47604155,SpaceX files to go public,science,398,576,nutjob2,2026-04-06 23:32:04.639639,1.443609022556391,True
+47648226,SpaceX and OpenAI: The Mega IPO Grift [video],science,26,10,throw0101c,2026-04-06 23:32:04.639639,0.37037037037037035,False
+47632504,"""Cognitive surrender"" leads AI users to abandon logical thinking, research finds",science,99,42,Bender,2026-04-06 23:32:04.639639,0.42,False
+47607394,SolveSpace (open source 2D/3D CAD) working on Windows 2000 (2025),science,40,6,ruevs,2026-04-06 23:32:04.639639,0.14634146341463414,False
+47645926,The Spaceballs sequel will be released in April next year,science,8,1,WaitWaitWha,2026-04-06 23:32:04.639639,0.1111111111111111,False
+47645240,SpaceX Pushes Back Crucial Starship Test Launch,science,14,11,bookmtn,2026-04-06 23:32:04.639639,0.7333333333333333,False
+47656678,"Musk asks SpaceX IPO banks to buy Grok AI subscriptions, NYT reports",science,10,0,1vuio0pswjnm7,2026-04-06 23:32:04.639639,0.0,False
+47660853,Book Review: There Is No Antimemetics Division,entertainment,95,71,ibobev,2026-04-06 23:32:04.639639,0.7395833333333334,False
+47663207,Show HN: I Built Paul Graham's Intellectual Captcha Idea,entertainment,23,17,nowflux,2026-04-06 23:32:04.639639,0.7083333333333334,False
+47655408,Show HN: I built a tiny LLM to demystify how language models work,entertainment,764,114,armanified,2026-04-06 23:32:04.639639,0.14901960784313725,True
+47652007,"Show HN: Real-time AI (audio/video in, voice out) on an M3 Pro with Gemma E2B",entertainment,221,24,karimf,2026-04-06 23:32:04.639639,0.10810810810810811,True
+47652322,Music for Programming,entertainment,298,152,merusame,2026-04-06 23:32:04.639639,0.5083612040133779,True
+47655392,Show HN: I made a YouTube search form with advanced filters,entertainment,293,184,nevernothing,2026-04-06 23:32:04.639639,0.6258503401360545,True
+47655268,"Show HN: Modo – I built an open-source alternative to Kiro, Cursor, and Windsurf",entertainment,91,18,mohshomis,2026-04-06 23:32:04.639639,0.1956521739130435,False
+47659363,"Show HN: I replaced Google Analytics with my own tool – no cookies, <1KB script",entertainment,8,4,VictorChanet,2026-04-06 23:32:04.639639,0.4444444444444444,False
+47658617,Show HN: I just built a MCP Server that connects Claude to all your wearables,entertainment,9,8,anton_salcher,2026-04-06 23:32:04.639639,0.8,False
+47646504,Show HN: OsintRadar – Curated directory for osint tools,entertainment,77,9,lexalizer,2026-04-06 23:32:04.639639,0.11538461538461539,False
+47642601,Show HN: M. C. Escher spiral in WebGL inspired by 3Blue1Brown,entertainment,169,28,laszlokorte,2026-04-06 23:32:04.639639,0.16470588235294117,False
+47645025,Show HN: Contrapunk – Real-time counterpoint harmony from guitar input,entertainment,116,54,waveywaves,2026-04-06 23:32:04.639639,0.46153846153846156,False
+47613118,Show HN: I built a small app for FSI German Course,entertainment,53,15,syedmsawaid,2026-04-06 23:32:04.639639,0.2777777777777778,False
+47656608,Show HN: Multi-agent coding assistant with a sandboxed Rust execution engine,entertainment,9,2,chrismeurer,2026-04-06 23:32:04.639639,0.2,False
+47653471,"Musician says AI company is cloning her music, filing claims against her",entertainment,115,19,lando2319,2026-04-06 23:32:04.639639,0.16379310344827586,False
+47625952,Show HN: I built a frontpage for personal blogs,entertainment,772,194,ramkarthikk,2026-04-06 23:32:04.639639,0.25097024579560157,True
+47624645,Show HN: Apfel – The free AI already on your Mac,entertainment,731,152,franze,2026-04-06 23:32:04.639639,0.20765027322404372,True
+47639779,"Show HN: sllm – Split a GPU node with other developers, unlimited tokens",entertainment,183,89,jrandolf,2026-04-06 23:32:04.639639,0.483695652173913,False
+47639303,"Show HN: I made open source, zero power PCB hackathon badges",entertainment,157,18,kaipereira,2026-04-06 23:32:04.639639,0.11392405063291139,False
+47655078,Show HN: Mdarena – Benchmark your Claude.md against your own PRs,entertainment,22,4,hudsongr,2026-04-06 23:32:04.639639,0.17391304347826086,False
+47639567,Show HN: TurboQuant-WASM – Google's vector quantization in the browser,entertainment,164,6,teamchong,2026-04-06 23:32:04.639639,0.03636363636363636,False
+47633947,The FAA’s flight restriction for drones is an attempt to criminalize filming ICE,entertainment,548,181,detaro,2026-04-06 23:32:04.639639,0.3296903460837887,True
+47638147,"Show HN: Pluck – Copy any UI from any website, paste it into AI coding tools",entertainment,19,17,bring-shrubbery,2026-04-06 23:32:04.639639,0.85,False
+47606560,"Show HN: Dull – Instagram Without Reels, YouTube Without Shorts (iOS)",entertainment,152,118,kasparnoor,2026-04-06 23:32:04.639639,0.7712418300653595,False
+47650894,"Show HN: Gecit – DPI bypass using eBPF sock_ops, no proxy or VPN",entertainment,8,2,boratanrikulu,2026-04-06 23:32:04.639639,0.2222222222222222,False
